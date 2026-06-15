@@ -12,7 +12,7 @@ dependencies = ["pyyaml>=6.0"]
 packages = ["src/templane_core"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0"]
+dev = ["pytest>=9.1.0"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
